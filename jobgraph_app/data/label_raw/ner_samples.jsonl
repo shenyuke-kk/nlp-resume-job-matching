@@ -1,0 +1,6 @@
+{"text": "熟悉 Python、PyTorch、Transformers，有 RAG 和知识图谱项目经验。", "entities": [{"text": "Python", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}]}
+{"text": "岗位要求熟悉文本分类、命名实体识别、语义匹配和问答系统。", "entities": [{"text": "文本分类", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "基于 nanoGPT 的 LoRA 微调实验，实现参数高效微调。", "entities": [{"text": "nanoGPT", "label": "PROJECT"}, {"text": "LoRA", "label": "SKILL"}]}
+{"text": "校园二手交易智能体项目使用大模型工作流实现商品信息抽取和买卖双方匹配。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "大模型工作流", "label": "SKILL"}, {"text": "商品信息抽取", "label": "SKILL"}]}
+{"text": "该岗位要求掌握 PyTorch、Transformers，并具备 RAG 项目经验。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "有 FastAPI、FAISS、Neo4j 使用经验者优先。", "entities": [{"text": "FastAPI", "label": "TOOL"}, {"text": "FAISS", "label": "TOOL"}, {"text": "Neo4j", "label": "TOOL"}]}

@@ -1,0 +1,8 @@
+岗位名称：大模型应用算法实习生
+
+岗位要求：
+1. 熟悉大语言模型基本原理；
+2. 熟悉 Prompt Engineering、RAG、Embedding、Reranker；
+3. 熟悉 LangChain、FastAPI、向量数据库等大模型应用开发工具；
+4. 有 LoRA、Prompt Tuning、模型微调经验优先；
+5. 能够完成大模型应用系统的设计、开发和效果评估。

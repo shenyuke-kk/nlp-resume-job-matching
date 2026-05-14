@@ -1,0 +1,106 @@
+{"text": "熟悉 Python、PyTorch、Transformers，有 RAG 和知识图谱项目经验。", "entities": [{"text": "Python", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}]}
+{"text": "岗位要求熟悉文本分类、命名实体识别、语义匹配和问答系统。", "entities": [{"text": "文本分类", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "基于 nanoGPT 的 LoRA 微调实验，实现参数高效微调。", "entities": [{"text": "nanoGPT", "label": "PROJECT"}, {"text": "LoRA", "label": "SKILL"}]}
+{"text": "校园二手交易智能体项目使用大模型工作流实现商品信息抽取和买卖双方匹配。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "大模型工作流", "label": "SKILL"}, {"text": "商品信息抽取", "label": "SKILL"}]}
+{"text": "该岗位要求掌握 PyTorch、Transformers，并具备 RAG 项目经验。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "有 FastAPI、FAISS、Neo4j 使用经验者优先。", "entities": [{"text": "FastAPI", "label": "TOOL"}, {"text": "FAISS", "label": "TOOL"}, {"text": "Neo4j", "label": "TOOL"}]}
+{"text": "基于 FastAPI 实现 GraphRAG 简历岗位匹配系统，并对 NER 效果进行评估。", "entities": [{"text": "FastAPI", "label": "TOOL"}, {"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "在 RAG 文档问答系统 中使用 Streamlit 和 Neo4j 完成系统开发。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "Streamlit", "label": "TOOL"}, {"text": "Neo4j", "label": "TOOL"}]}
+{"text": "熟悉 Transformers、语义匹配 和 文本分类，能够独立完成 NLP 算法研发。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}]}
+{"text": "熟悉 Python、PyTorch 和 BERT，能够独立完成 NLP 算法研发。", "entities": [{"text": "Python", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}]}
+{"text": "在 招聘岗位语义匹配系统 中使用 VS Code 和 FastAPI 完成系统开发。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "VS Code", "label": "TOOL"}, {"text": "FastAPI", "label": "TOOL"}]}
+{"text": "在 校园二手交易智能体 中使用 VS Code 和 HuggingFace 完成系统开发。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "VS Code", "label": "TOOL"}, {"text": "HuggingFace", "label": "TOOL"}]}
+{"text": "参与 招聘岗位语义匹配系统，主要负责 NER 模块和 大模型微调 模块。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "NER", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}]}
+{"text": "熟悉 RAG、知识图谱 和 文本分类，能够独立完成 NLP 算法研发。", "entities": [{"text": "RAG", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}]}
+{"text": "岗位要求掌握 NER 和 Transformers，熟悉 Streamlit 者优先。", "entities": [{"text": "NER", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "岗位要求掌握 BERT 和 PyTorch，熟悉 HuggingFace 者优先。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "HuggingFace", "label": "TOOL"}]}
+{"text": "熟悉 知识图谱、Prompt Engineering 和 RAG，能够独立完成 NLP 算法研发。", "entities": [{"text": "知识图谱", "label": "SKILL"}, {"text": "Prompt Engineering", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "候选人具备 NER、大模型微调、Python 相关项目经验。", "entities": [{"text": "NER", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}]}
+{"text": "基于 VS Code 实现 中文知识图谱问答系统，并对 BERT 效果进行评估。", "entities": [{"text": "VS Code", "label": "TOOL"}, {"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "BERT", "label": "SKILL"}]}
+{"text": "参与 GraphRAG 简历岗位匹配系统，主要负责 语义匹配 模块和 Prompt Engineering 模块。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "Prompt Engineering", "label": "SKILL"}]}
+{"text": "基于 LangChain 实现 招聘岗位语义匹配系统，并对 文本分类 效果进行评估。", "entities": [{"text": "LangChain", "label": "TOOL"}, {"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "文本分类", "label": "SKILL"}]}
+{"text": "基于 FastAPI 实现 GraphRAG 简历岗位匹配系统，并对 命名实体识别 效果进行评估。", "entities": [{"text": "FastAPI", "label": "TOOL"}, {"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "命名实体识别", "label": "SKILL"}]}
+{"text": "岗位要求掌握 Transformers 和 Prompt Engineering，熟悉 Streamlit 者优先。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "Prompt Engineering", "label": "SKILL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "熟悉 大模型微调、LoRA 和 命名实体识别，能够独立完成 NLP 算法研发。", "entities": [{"text": "大模型微调", "label": "SKILL"}, {"text": "LoRA", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}]}
+{"text": "基于 Neo4j 实现 nanoGPT LoRA 微调项目，并对 知识图谱 效果进行评估。", "entities": [{"text": "Neo4j", "label": "TOOL"}, {"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "知识图谱", "label": "SKILL"}]}
+{"text": "岗位要求掌握 文本分类 和 问答系统，熟悉 Docker 者优先。", "entities": [{"text": "文本分类", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}, {"text": "Docker", "label": "TOOL"}]}
+{"text": "基于 FAISS 实现 RAG 文档问答系统，并对 RAG 效果进行评估。", "entities": [{"text": "FAISS", "label": "TOOL"}, {"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "候选人具备 命名实体识别、Transformers、Reranker 相关项目经验。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "Reranker", "label": "SKILL"}]}
+{"text": "参与 nanoGPT LoRA 微调项目，主要负责 命名实体识别 模块和 问答系统 模块。", "entities": [{"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "命名实体识别", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "岗位要求掌握 PyTorch 和 BERT，熟悉 FastAPI 者优先。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "FastAPI", "label": "TOOL"}]}
+{"text": "岗位要求掌握 大模型微调 和 LoRA，熟悉 FAISS 者优先。", "entities": [{"text": "大模型微调", "label": "SKILL"}, {"text": "LoRA", "label": "SKILL"}, {"text": "FAISS", "label": "TOOL"}]}
+{"text": "在 RAG 文档问答系统 中使用 LangChain 和 Streamlit 完成系统开发。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "LangChain", "label": "TOOL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "参与 中文知识图谱问答系统，主要负责 Embedding 模块和 Transformers 模块。", "entities": [{"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "Embedding", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}]}
+{"text": "岗位要求掌握 LoRA 和 BERT，熟悉 VS Code 者优先。", "entities": [{"text": "LoRA", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "VS Code", "label": "TOOL"}]}
+{"text": "候选人具备 NER、知识图谱、语义匹配 相关项目经验。", "entities": [{"text": "NER", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}]}
+{"text": "参与 招聘岗位语义匹配系统，主要负责 大模型微调 模块和 RAG 模块。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "大模型微调", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "在 GraphRAG 简历岗位匹配系统 中使用 Neo4j 和 Git 完成系统开发。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "Neo4j", "label": "TOOL"}, {"text": "Git", "label": "TOOL"}]}
+{"text": "熟悉 BERT、Transformers 和 问答系统，能够独立完成 NLP 算法研发。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "在 中文知识图谱问答系统 中使用 HuggingFace 和 FAISS 完成系统开发。", "entities": [{"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "HuggingFace", "label": "TOOL"}, {"text": "FAISS", "label": "TOOL"}]}
+{"text": "参与 招聘岗位语义匹配系统，主要负责 Embedding 模块和 NER 模块。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "Embedding", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "岗位要求掌握 Python 和 问答系统，熟悉 FAISS 者优先。", "entities": [{"text": "Python", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}, {"text": "FAISS", "label": "TOOL"}]}
+{"text": "基于 Docker 实现 招聘岗位语义匹配系统，并对 问答系统 效果进行评估。", "entities": [{"text": "Docker", "label": "TOOL"}, {"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "熟悉 语义匹配、文本分类 和 Transformers，能够独立完成 NLP 算法研发。", "entities": [{"text": "语义匹配", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}]}
+{"text": "参与 GraphRAG 简历岗位匹配系统，主要负责 NER 模块和 Reranker 模块。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "NER", "label": "SKILL"}, {"text": "Reranker", "label": "SKILL"}]}
+{"text": "在 RAG 文档问答系统 中使用 VS Code 和 FAISS 完成系统开发。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "VS Code", "label": "TOOL"}, {"text": "FAISS", "label": "TOOL"}]}
+{"text": "岗位要求掌握 文本分类 和 Transformers，熟悉 LangChain 者优先。", "entities": [{"text": "文本分类", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "LangChain", "label": "TOOL"}]}
+{"text": "岗位要求掌握 Reranker 和 Python，熟悉 FAISS 者优先。", "entities": [{"text": "Reranker", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}, {"text": "FAISS", "label": "TOOL"}]}
+{"text": "岗位要求掌握 语义匹配 和 BERT，熟悉 FastAPI 者优先。", "entities": [{"text": "语义匹配", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "FastAPI", "label": "TOOL"}]}
+{"text": "在 RAG 文档问答系统 中使用 FAISS 和 VS Code 完成系统开发。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "FAISS", "label": "TOOL"}, {"text": "VS Code", "label": "TOOL"}]}
+{"text": "参与 GraphRAG 简历岗位匹配系统，主要负责 LoRA 模块和 Transformers 模块。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "LoRA", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}]}
+{"text": "基于 VS Code 实现 中文知识图谱问答系统，并对 RAG 效果进行评估。", "entities": [{"text": "VS Code", "label": "TOOL"}, {"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "岗位要求掌握 Prompt Engineering 和 BERT，熟悉 VS Code 者优先。", "entities": [{"text": "Prompt Engineering", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "VS Code", "label": "TOOL"}]}
+{"text": "基于 Streamlit 实现 RAG 文档问答系统，并对 语义匹配 效果进行评估。", "entities": [{"text": "Streamlit", "label": "TOOL"}, {"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "语义匹配", "label": "SKILL"}]}
+{"text": "参与 RAG 文档问答系统，主要负责 知识图谱 模块和 命名实体识别 模块。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}]}
+{"text": "候选人具备 Embedding、PyTorch、BERT 相关项目经验。", "entities": [{"text": "Embedding", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}]}
+{"text": "在 GraphRAG 简历岗位匹配系统 中使用 FAISS 和 LangChain 完成系统开发。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "FAISS", "label": "TOOL"}, {"text": "LangChain", "label": "TOOL"}]}
+{"text": "候选人具备 命名实体识别、语义匹配、BERT 相关项目经验。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}]}
+{"text": "熟悉 Transformers、知识图谱 和 问答系统，能够独立完成 NLP 算法研发。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "熟悉 命名实体识别、PyTorch 和 Python，能够独立完成 NLP 算法研发。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}]}
+{"text": "岗位要求掌握 Transformers 和 NER，熟悉 Streamlit 者优先。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "岗位要求掌握 Reranker 和 BERT，熟悉 VS Code 者优先。", "entities": [{"text": "Reranker", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "VS Code", "label": "TOOL"}]}
+{"text": "在 中文知识图谱问答系统 中使用 Git 和 Streamlit 完成系统开发。", "entities": [{"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "Git", "label": "TOOL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "参与 校园二手交易智能体，主要负责 BERT 模块和 PyTorch 模块。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "BERT", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}]}
+{"text": "基于 LangChain 实现 中文知识图谱问答系统，并对 Prompt Engineering 效果进行评估。", "entities": [{"text": "LangChain", "label": "TOOL"}, {"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "Prompt Engineering", "label": "SKILL"}]}
+{"text": "参与 中文知识图谱问答系统，主要负责 PyTorch 模块和 问答系统 模块。", "entities": [{"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "基于 FAISS 实现 RAG 文档问答系统，并对 PyTorch 效果进行评估。", "entities": [{"text": "FAISS", "label": "TOOL"}, {"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "PyTorch", "label": "SKILL"}]}
+{"text": "参与 RAG 文档问答系统，主要负责 问答系统 模块和 大模型微调 模块。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "问答系统", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}]}
+{"text": "熟悉 命名实体识别、BERT 和 Embedding，能够独立完成 NLP 算法研发。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "BERT", "label": "SKILL"}, {"text": "Embedding", "label": "SKILL"}]}
+{"text": "候选人具备 Embedding、Transformers、文本分类 相关项目经验。", "entities": [{"text": "Embedding", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}]}
+{"text": "在 校园二手交易智能体 中使用 Docker 和 Git 完成系统开发。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "Docker", "label": "TOOL"}, {"text": "Git", "label": "TOOL"}]}
+{"text": "熟悉 Embedding、大模型微调 和 Prompt Engineering，能够独立完成 NLP 算法研发。", "entities": [{"text": "Embedding", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}, {"text": "Prompt Engineering", "label": "SKILL"}]}
+{"text": "候选人具备 BERT、Python、问答系统 相关项目经验。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "候选人具备 Python、PyTorch、大模型微调 相关项目经验。", "entities": [{"text": "Python", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}]}
+{"text": "在 中文知识图谱问答系统 中使用 Neo4j 和 HuggingFace 完成系统开发。", "entities": [{"text": "中文知识图谱问答系统", "label": "PROJECT"}, {"text": "Neo4j", "label": "TOOL"}, {"text": "HuggingFace", "label": "TOOL"}]}
+{"text": "参与 校园二手交易智能体，主要负责 大模型微调 模块和 Embedding 模块。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "大模型微调", "label": "SKILL"}, {"text": "Embedding", "label": "SKILL"}]}
+{"text": "熟悉 RAG、文本分类 和 Python，能够独立完成 NLP 算法研发。", "entities": [{"text": "RAG", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}]}
+{"text": "参与 nanoGPT LoRA 微调项目，主要负责 Embedding 模块和 LoRA 模块。", "entities": [{"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "Embedding", "label": "SKILL"}, {"text": "LoRA", "label": "SKILL"}]}
+{"text": "参与 RAG 文档问答系统，主要负责 Reranker 模块和 Transformers 模块。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "Reranker", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}]}
+{"text": "在 GraphRAG 简历岗位匹配系统 中使用 Docker 和 Streamlit 完成系统开发。", "entities": [{"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "Docker", "label": "TOOL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "候选人具备 PyTorch、知识图谱、RAG 相关项目经验。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "RAG", "label": "SKILL"}]}
+{"text": "熟悉 PyTorch、语义匹配 和 命名实体识别，能够独立完成 NLP 算法研发。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}]}
+{"text": "候选人具备 RAG、Python、NER 相关项目经验。", "entities": [{"text": "RAG", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "熟悉 RAG、PyTorch 和 语义匹配，能够独立完成 NLP 算法研发。", "entities": [{"text": "RAG", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}]}
+{"text": "熟悉 命名实体识别、文本分类 和 PyTorch，能够独立完成 NLP 算法研发。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}]}
+{"text": "候选人具备 命名实体识别、语义匹配、Embedding 相关项目经验。", "entities": [{"text": "命名实体识别", "label": "SKILL"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "Embedding", "label": "SKILL"}]}
+{"text": "熟悉 Transformers、文本分类 和 问答系统，能够独立完成 NLP 算法研发。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "文本分类", "label": "SKILL"}, {"text": "问答系统", "label": "SKILL"}]}
+{"text": "候选人具备 问答系统、Embedding、LoRA 相关项目经验。", "entities": [{"text": "问答系统", "label": "SKILL"}, {"text": "Embedding", "label": "SKILL"}, {"text": "LoRA", "label": "SKILL"}]}
+{"text": "在 nanoGPT LoRA 微调项目 中使用 LangChain 和 Streamlit 完成系统开发。", "entities": [{"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "LangChain", "label": "TOOL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "参与 校园二手交易智能体，主要负责 语义匹配 模块和 命名实体识别 模块。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "语义匹配", "label": "SKILL"}, {"text": "命名实体识别", "label": "SKILL"}]}
+{"text": "岗位要求掌握 Transformers 和 Python，熟悉 Git 者优先。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}, {"text": "Git", "label": "TOOL"}]}
+{"text": "候选人具备 BERT、PyTorch、NER 相关项目经验。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "在 校园二手交易智能体 中使用 VS Code 和 Docker 完成系统开发。", "entities": [{"text": "校园二手交易智能体", "label": "PROJECT"}, {"text": "VS Code", "label": "TOOL"}, {"text": "Docker", "label": "TOOL"}]}
+{"text": "岗位要求掌握 Transformers 和 Embedding，熟悉 Streamlit 者优先。", "entities": [{"text": "Transformers", "label": "SKILL"}, {"text": "Embedding", "label": "SKILL"}, {"text": "Streamlit", "label": "TOOL"}]}
+{"text": "岗位要求掌握 语义匹配 和 Transformers，熟悉 Git 者优先。", "entities": [{"text": "语义匹配", "label": "SKILL"}, {"text": "Transformers", "label": "SKILL"}, {"text": "Git", "label": "TOOL"}]}
+{"text": "候选人具备 语义匹配、Reranker、大模型微调 相关项目经验。", "entities": [{"text": "语义匹配", "label": "SKILL"}, {"text": "Reranker", "label": "SKILL"}, {"text": "大模型微调", "label": "SKILL"}]}
+{"text": "基于 FastAPI 实现 招聘岗位语义匹配系统，并对 语义匹配 效果进行评估。", "entities": [{"text": "FastAPI", "label": "TOOL"}, {"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "语义匹配", "label": "SKILL"}]}
+{"text": "基于 Neo4j 实现 GraphRAG 简历岗位匹配系统，并对 NER 效果进行评估。", "entities": [{"text": "Neo4j", "label": "TOOL"}, {"text": "GraphRAG 简历岗位匹配系统", "label": "PROJECT"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "熟悉 BERT、知识图谱 和 NER，能够独立完成 NLP 算法研发。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "在 招聘岗位语义匹配系统 中使用 Docker 和 VS Code 完成系统开发。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "Docker", "label": "TOOL"}, {"text": "VS Code", "label": "TOOL"}]}
+{"text": "基于 VS Code 实现 nanoGPT LoRA 微调项目，并对 Reranker 效果进行评估。", "entities": [{"text": "VS Code", "label": "TOOL"}, {"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "Reranker", "label": "SKILL"}]}
+{"text": "岗位要求掌握 PyTorch 和 Reranker，熟悉 HuggingFace 者优先。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "Reranker", "label": "SKILL"}, {"text": "HuggingFace", "label": "TOOL"}]}
+{"text": "岗位要求掌握 PyTorch 和 Python，熟悉 LangChain 者优先。", "entities": [{"text": "PyTorch", "label": "SKILL"}, {"text": "Python", "label": "SKILL"}, {"text": "LangChain", "label": "TOOL"}]}
+{"text": "在 RAG 文档问答系统 中使用 Docker 和 Neo4j 完成系统开发。", "entities": [{"text": "RAG 文档问答系统", "label": "PROJECT"}, {"text": "Docker", "label": "TOOL"}, {"text": "Neo4j", "label": "TOOL"}]}
+{"text": "参与 招聘岗位语义匹配系统，主要负责 Prompt Engineering 模块和 NER 模块。", "entities": [{"text": "招聘岗位语义匹配系统", "label": "PROJECT"}, {"text": "Prompt Engineering", "label": "SKILL"}, {"text": "NER", "label": "SKILL"}]}
+{"text": "熟悉 BERT、PyTorch 和 知识图谱，能够独立完成 NLP 算法研发。", "entities": [{"text": "BERT", "label": "SKILL"}, {"text": "PyTorch", "label": "SKILL"}, {"text": "知识图谱", "label": "SKILL"}]}
+{"text": "在 nanoGPT LoRA 微调项目 中使用 VS Code 和 FastAPI 完成系统开发。", "entities": [{"text": "nanoGPT LoRA 微调项目", "label": "PROJECT"}, {"text": "VS Code", "label": "TOOL"}, {"text": "FastAPI", "label": "TOOL"}]}

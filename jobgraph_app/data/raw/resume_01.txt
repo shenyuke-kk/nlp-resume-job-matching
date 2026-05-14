@@ -1,0 +1,14 @@
+姓名：李华
+国籍：中国
+学历：本科
+毕业院校：清华大学
+专业：数学与应用数学
+求职方向：NLP算法实习生
+
+技能：
+Python、PyTorch、Transformers、BERT、LoRA、RAG、FastAPI、FAISS、Neo4j、命名实体识别、文本分类。
+
+项目经历：
+1. 基于 nanoGPT 的 LoRA 微调实验，实现参数高效微调。
+2. 校园二手交易智能体项目，使用大模型工作流实现商品信息抽取、买卖双方匹配和邮件通知。
+3. 学习过 NER、token classification、seqeval 评估、Transformers Trainer。
